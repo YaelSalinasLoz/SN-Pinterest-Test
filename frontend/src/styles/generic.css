@@ -1,0 +1,301 @@
+/*@font-face {
+
+}*/
+  :root {
+    --primary-color: #8F6593;
+  
+    --primary-color-button: #AEA4BF;
+  
+    --page-background-color: #F3F3EE;
+
+    --page-secondary-background-color: #E3E4DB;
+
+    --page-lining-color: #CDCDCD;
+
+    --page-contrast-color: #3B252C;
+
+    --image-radius: 1.5vw;
+
+    --generic-margin: 10px;
+
+    --content-size: 95%;
+  
+    /*--primary-font: Ambit;*/
+  }
+
+  /*div{
+    font-family: Ambit;
+  }*/
+
+  * { 
+    box-sizing: border-box; 
+    color: var(--page-contrast-color);
+}
+
+input{
+    padding: calc(var(--generic-margin) * 2);
+    border-radius: var(--image-radius);
+
+    width:100%;
+    height: 7vh;
+
+    background-color: var(--page-secondary-background-color);
+
+    overflow-y: visible;
+
+    border-style: none;
+
+    
+}
+
+select {
+    padding: 1rem 1rem;                      /* solo horizontal */
+    border-radius: var(--image-radius);
+    width: 100%;
+    height: 7vh;                          /* suficiente */
+    background-color: var(--page-secondary-background-color);
+    border: none;
+    line-height: normal;                     /* centra el texto verticalmente */
+}
+
+option {
+    padding: 0;                           /* no hace caso de todas formas */
+    line-height: normal;                  /* seguro y estable */
+}
+
+/*select{
+    height: 10vh;
+}*/
+
+textarea{
+    padding:5px;
+    border-radius: 5px;
+}
+
+  button {
+    padding: 0.5em 1em;
+
+    height: 40px;
+
+    color: var(--page-lining-color);
+
+    background-color: var(--page-contrast-color);
+    border-radius: var(--image-radius);
+
+    border-style: none;
+
+    width: fit-content;
+    
+    font-weight: bold;
+    white-space: nowrap;
+
+    cursor: pointer;
+  }
+  
+  button:hover{
+      background-color: color-mix(in srgb, var(--page-contrast-color) 90%, #ffffff);
+  }
+
+  img{
+    border-radius: var(--image-radius);
+  }
+
+.nomargin{
+    padding: 0;
+    margin: 0;
+}
+
+.pagecontent{
+    position: absolute;
+
+    top:0;
+    left: calc(100% - var(--content-size));
+
+    width: var(--content-size);
+    height: fit-content;
+
+    padding: var(--generic-margin);
+
+    background-color: var(--page-background-color);
+}
+
+.spacer {
+    height:1vw;
+    width: 1vw;
+}
+
+.bigspacer {
+    height:100%;
+    width: 100%;
+}
+
+.width60{
+    height:fit-content;
+    width:60%;
+}
+
+.width40{
+    height:fit-content;
+    width:40%;
+}
+
+.aligntop{
+    position: relative;
+
+    margin-top: auto;
+}
+
+.alignright{
+    position: relative;
+
+    margin-right: auto;
+}
+
+.alignbottom{
+    position: relative;
+
+    margin-bottom: auto;
+}
+
+.alignleft{
+    position: relative;
+
+    margin-left: auto;
+}
+
+.columns{
+    display:flex;
+    flex-direction: row;
+
+    width:100%;
+}
+
+.rows{
+    display:flex;
+    flex-direction: column;
+
+    height:100%;
+}
+
+.image-column{
+    display:flex;
+    flex-direction: column;
+
+    height: fit-content;
+    
+    flex-basis: 15vw; 
+    
+    flex-shrink: 1; 
+    flex-grow: 1;
+    
+    min-width: 1vw;
+
+    margin: var(--generic-margin / 2);
+}
+
+  .tabheader{
+    display:flex;
+    flex-direction: row;
+    align-items: center;
+    width:inherit;
+    padding: 10px;
+    background-color: #3D5A80;
+    color: white;
+}
+
+.paddedbox{
+    position: relative;
+
+    padding: var(--generic-margin);
+}
+
+.fillbox{
+    height: 100%;
+    width:100%;
+}
+
+.imgbutton-container{
+    position: relative;
+
+    width: 100%;
+    height: fit-content;
+
+    padding: var(--generic-margin);
+
+    cursor: pointer;
+}
+
+.imgbutton-icon{
+    width: 100%;
+    height: auto;
+
+    border-radius: var(--image-radius);
+
+        display: block;
+}
+
+.imgbutton-overlay{
+    position: absolute;
+    
+    width: 100%;
+    height: 100%;
+
+    top:0;
+    left:0;
+
+    border-radius: var(--image-radius);
+
+    background-color: rgba(0, 0, 0, 0.1); 
+
+    z-index: 1;
+
+    pointer-events: none;
+
+    opacity: 0;
+    transition: opacity 0.1s ease;
+}
+
+.aligncenter{
+    position: relative;
+
+    margin-left: auto;
+    margin-right: auto;
+    margin-top: auto;
+    margin-bottom: auto;
+
+    display:flex;
+    flex-direction: row;
+}
+
+.imgbutton-container:hover .imgbutton-overlay {
+    opacity: 1; 
+}
+
+.floatingimgbuttoncontainer{
+    width: 4vw;
+    height: 4vw;
+
+    margin: var(--generic-margin);
+}
+
+h2, h3, h4, h5, h6 {
+    margin-top: var(--generic-margin);
+    margin-bottom: var(--generic-margin);
+}
+
+.title{
+    position: sticky;
+
+    background-color: var(--page-secondary-background-color);
+
+    display:flex;
+    flex-direction: row;
+
+    width:100%;
+
+    border-radius: var(--image-radius);
+}
+
+label{
+    margin: var(--generic-margin);
+}
